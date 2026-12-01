@@ -1,0 +1,238 @@
+/* ==========================================
+   RESET & VARIABEL TEMA OLD MONEY ELEGANT
+   ========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cinzel', 'Georgia', serif;
+}
+
+:root {
+  --emerald-dark: #020f0a;
+  --emerald-main: #052618;
+  --emerald-light: #0d4a30;
+  --gold-primary: #d4af37;
+  --gold-light: #f3e5ab;
+  --obsidian: #080c0a;
+  --text-light: #f4f6f5;
+  --text-muted: #a3b8b0;
+  --border-gold: rgba(212, 175, 55, 0.4);
+  --card-3d-bg: linear-gradient(145deg, rgba(5, 38, 24, 0.85) 0%, rgba(2, 15, 10, 0.95) 100%);
+  --gradient-emerald: linear-gradient(135deg, #020f0a 0%, #052618 50%, #080c0a 100%);
+}
+
+body {
+  background-color: var(--obsidian);
+  color: var(--text-light);
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ==========================================
+   NAVIGASI MEWAH & BADGE PWA
+   ========================================== */
+header {
+  background: rgba(2, 15, 10, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--gold-primary);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 1.2rem 2rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--gold-primary);
+  text-decoration: none;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.logo span {
+  font-size: 0.8rem;
+  display: block;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--gold-primary);
+  text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+/* ==========================================
+   TAMPILAN CARD & ELEMEN 3D
+   ========================================== */
+.container {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  flex: 1;
+  width: 100%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--gold-primary);
+  margin-bottom: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.card-3d {
+  background: var(--card-3d-bg);
+  border: 1px solid var(--border-gold);
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  box-shadow: 10px 15px 35px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-3d:hover {
+  transform: translateY(-8px) rotateX(2deg);
+  box-shadow: 15px 25px 45px rgba(5, 38, 24, 0.6), 0 0 15px rgba(212, 175, 55, 0.2);
+}
+
+.card-3d h3 {
+  color: var(--gold-primary);
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.card-3d p {
+  color: var(--text-muted);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+}
+
+/* ==========================================
+   FORM & KARTU ANTREAN 3D MEWAH
+   ========================================== */
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--gold-primary);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.9rem;
+  background: rgba(8, 12, 10, 0.85);
+  border: 1px solid var(--border-gold);
+  border-radius: 4px;
+  color: var(--text-light);
+  font-size: 1rem;
+  outline: none;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #d4af37 0%, #aa820a 100%);
+  color: var(--obsidian);
+  padding: 0.9rem 2rem;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 1.5px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-gold:hover {
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
+  transform: translateY(-2px);
+}
+
+/* KARTU DIKLIP ANTREAN HARIAN */
+.queue-ticket-3d {
+  background: linear-gradient(135deg, #052618 0%, #080c0a 100%);
+  border: 2px solid var(--gold-primary);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.9);
+  margin-top: 2rem;
+  display: none;
+}
+
+.queue-number {
+  font-size: 3.5rem;
+  color: var(--gold-primary);
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin: 1rem 0;
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+footer {
+  background: var(--emerald-dark);
+  color: var(--text-muted);
+  text-align: center;
+  padding: 2rem 0;
+  border-top: 1px solid var(--border-gold);
+  font-size: 0.85rem;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: auto;
+}
+
+@media (max-width: 992px) {
+  .navbar { flex-direction: column; gap: 1rem; }
+  .nav-links { flex-wrap: wrap; justify-content: center; }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haven - Reservasi Meja</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">HAVEN <span>Coffee, Eatery & Music</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservation.html" class="active">Reservasi Meja</a></li>
+        <li><a href="order.html">Pemesanan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container" style="max-width: 600px;">
+    <h2 class="section-title">RESERVASI MEJA EXCLUSIVE</h2>
+
+    <div class="card-3d">
+      <form id="reservation-form">
+        <div class="form-group">
+          <label for="res-name">Nama Lengkap Pemesan</label>
+          <input type="text" id="res-name" placeholder="Masukkan nama lengkap Anda" required>
+        </div>
+
+        <div class="form-group">
+          <label for="res-phone">Nomor Telepon / WhatsApp</label>
+          <input type="tel" id="res-phone" placeholder="08xxxxxxxxxx" required>
+        </div>
+
+        <div class="form-group">
+          <label for="res-guests">Jumlah Tamu</label>
+          <select id="res-guests" required>
+            <option value="2 Person">2 Orang (VIP Table)</option>
+            <option value="4 Person">4 Orang (Family Lounge)</option>
+            <option value="6+ Person">6+ Orang (Private Chamber)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="res-date">Tanggal & Waktu Kedatangan</label>
+          <input type="datetime-local" id="res-date" required>
+        </div>
+
+        <button type="submit" class="btn-gold">PROSES RESERVASI & DAPATKAN ANTREAN</button>
+      </form>
+    </div>
+
+    <!-- Tiket Antrean Otomatis 3D -->
+    <div id="queue-ticket" class="queue-ticket-3d">
+      <h3 style="color: var(--gold-primary); font-size: 1.2rem;">HAVEN RESERVATION TICKET</h3>
+      <div id="ticket-number" class="queue-number">HAVEN-R-000</div>
+      <p><strong id="ticket-name" style="color: white;">-</strong> (<span id="ticket-phone">-</span>)</p>
+      <p id="ticket-details" style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">-</p>
+      <p style="font-size: 0.8rem; color: var(--gold-primary); margin-top: 1rem;">*Simpan atau Ambil Tangkapan Layar Tiket Antrean Ini.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haven Coffee, Eatery & Music.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
